@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "pages": [
   {
    "id": "hokusai_kajikazawa_in_kai_province",
@@ -13,7 +13,7 @@
   },
   {
    "id": "hokusai_kintai_bridge_in_suo_province",
-   "title": "Kintai Bridge in Su\u014d Province",
+   "title": "Kintai Bridge in Suō Province",
    "difficulty": "Hard",
    "category": "Landmarks",
    "bg": "#DFDFD7",
@@ -33,7 +33,7 @@
   },
   {
    "id": "van_gogh_la_nuit_etoilee",
-   "title": "La Nuit \u00c9toil\u00e9e",
+   "title": "La Nuit Étoilée",
    "difficulty": "Expert",
    "category": "Expert",
    "bg": "#B2B5B5",
@@ -63,7 +63,7 @@
   },
   {
    "id": "macke_turkish_cafe",
-   "title": "Turkish Caf\u00e9",
+   "title": "Turkish Café",
    "difficulty": "Medium",
    "category": "Art",
    "bg": "#E7C9BB",
@@ -113,7 +113,7 @@
   },
   {
    "id": "aivazovsky_russian_the_ninth",
-   "title": "Russian \u00ab\u0414\u0435\u0432\u044f\u0442\u044b\u0439 \u0412\u0430\u043b\u00bb The Ninth",
+   "title": "Russian «Девятый Вал» The Ninth",
    "difficulty": "Expert",
    "category": "Expert",
    "bg": "#D8C7B5",
@@ -133,7 +133,7 @@
   },
   {
    "id": "steinlen_tournee_du_chat_noir_de",
-   "title": "Tourn\u00e9e du Chat Noir de",
+   "title": "Tournée du Chat Noir de",
    "difficulty": "Easy",
    "category": "Animals",
    "bg": "#D9CBC2",
@@ -153,7 +153,7 @@
   },
   {
    "id": "klimt_entwurf_fur_den_wandfries_im",
-   "title": "Entwurf f\u00fcr den Wandfries im",
+   "title": "Entwurf für den Wandfries im",
    "difficulty": "Expert",
    "category": "Expert",
    "bg": "#DFD7CE",
@@ -183,12 +183,72 @@
   },
   {
    "id": "holiday_santa_gift",
-   "title": "Santa\u2019s Christmas Gift",
+   "title": "Santa’s Christmas Gift",
    "difficulty": "Easy",
    "category": "Christmas",
    "bg": "#F2E9D8",
    "colors": 10,
    "regions": 37,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_sleigh_moon",
+   "title": "Reindeer Sleigh by Moonlight",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 10,
+   "regions": 24,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_snow_globe",
+   "title": "A Winter Village Snow Globe",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 8,
+   "regions": 40,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_gingerbread_street",
+   "title": "Gingerbread Lane",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 6,
+   "regions": 34,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_cocoa_marshmallows",
+   "title": "Marshmallow Cocoa",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 8,
+   "regions": 21,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_ribbon_wreath",
+   "title": "A Christmas Wreath",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 6,
+   "regions": 45,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_snowman_scarf",
+   "title": "Snowman in a Red Scarf",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 8,
+   "regions": 27,
    "since": "2026-11-26"
   },
   {
