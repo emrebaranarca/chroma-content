@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "pages": [
   {
    "id": "hokusai_kajikazawa_in_kai_province",
@@ -180,6 +180,96 @@
    "colors": 14,
    "regions": 268,
    "since": "2026-10-17"
+  },
+  {
+   "id": "holiday_santa_gift",
+   "title": "Santa\u2019s Christmas Gift",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 10,
+   "regions": 37,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_tree_lights",
+   "title": "Christmas Tree Lights",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 8,
+   "regions": 29,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_fireplace_stockings",
+   "title": "Stockings by the Fireplace",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 7,
+   "regions": 26,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_ribbon_gifts",
+   "title": "Gifts Wrapped in Ribbon",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 7,
+   "regions": 20,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_midnight_clock",
+   "title": "A Midnight Countdown",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 6,
+   "regions": 27,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_fireworks_city",
+   "title": "New Year Fireworks",
+   "difficulty": "Medium",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 7,
+   "regions": 98,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "holiday_countdown_toast",
+   "title": "New Year Sparkle",
+   "difficulty": "Easy",
+   "category": "Christmas",
+   "bg": "#F2E9D8",
+   "colors": 5,
+   "regions": 17,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "hokkei_preparations_for_the_new_year",
+   "title": "Preparations for the New Year",
+   "difficulty": "Hard",
+   "category": "Christmas",
+   "bg": "#EEEAE4",
+   "colors": 14,
+   "regions": 359,
+   "since": "2026-11-26"
+  },
+  {
+   "id": "utamaro_geisha_walking_through_the_snow",
+   "title": "Geisha Walking Through the Snow",
+   "difficulty": "Medium",
+   "category": "Christmas",
+   "bg": "#DBD5CF",
+   "colors": 16,
+   "regions": 204,
+   "since": "2026-11-26"
   },
   {
    "id": "christmas",
